@@ -4034,10 +4034,10 @@ node-releases@^1.1.73:
   resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-1.1.73.tgz#dd4e81ddd5277ff846b80b52bb40c49edf7a7b20"
   integrity sha512-uW7fodD6pyW2FZNZnp/Z3hvWKeEW1Y8R1+1CnErE8cXFXzl5blBOoVB41CvMer6P6Q0S5FXDwcHgFd1Wj0U9zg==
 
-nodemailer@^6.6.1:
-  version "6.10.1"
-  resolved "https://registry.yarnpkg.com/nodemailer/-/nodemailer-6.10.1.tgz#cbc434c54238f83a51c07eabd04e2b3e832da623"
-  integrity sha512-Z+iLaBGVaSjbIzQ4pX6XV41HrooLsQ10ZWPUehGmuantvzWoDVBnmsdUcOIDM1t+yPor5pDhVlDESgOMEGxhHA==
+nodemailer@^10.0.0:
+  version "10.6.2"
+  resolved "https://registry.yarnpkg.com/nodemailer/-/nodemailer-10.6.2.tgz#6b75c3a9171a9a69022d7b23846a15f9498c4c1d"
+  integrity sha512-YZFYjE+wUnu1/lCmB/maoHrU2S1WEsHX+1+91CBX4YCEuvr+Gh/ZJ0GWlaaUJ0iMfzKwYEBXfOK4YO5QLEbRMw==
 
 normalize-package-data@^2.3.2:
   version "2.5.0"
